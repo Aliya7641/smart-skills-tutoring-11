@@ -1,0 +1,11 @@
+smart-skills-tutoring-KMS1/
+│
+├─ index.html
+├─ student.html
+├─ tutor.html
+├─ trial.html
+├─ referral.html
+├─ dashboard.html
+├─ thankyou.html
+├─ style.css
+└─ app.js
